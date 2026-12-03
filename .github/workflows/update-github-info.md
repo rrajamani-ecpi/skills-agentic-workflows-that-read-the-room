@@ -17,6 +17,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -32,13 +33,14 @@ Use these official sources for content updates:
 - Repository notes: `notes/mona-notes.md`
 - GitHub Blog latest posts: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 ## Task
 
 1. Review Mona's notes in `notes/mona-notes.md` to understand priorities and style guidelines.
-2. Fetch and review content from GitHub Blog (latest) and GitHub Changelog.
+2. Fetch and review content from GitHub Blog (latest), GitHub Changelog, and Awesome Copilot workflows.
 3. Update `site/content/github-info.md` with concise, practical updates that readers will find valuable.
-4. Include source context when content comes from the GitHub Blog or GitHub Changelog.
+4. Include source context when content comes from the GitHub Blog, GitHub Changelog, or Awesome Copilot workflows.
 5. Create a pull request for Mona to review with these updates.
 
 ## Important constraints
@@ -46,6 +48,6 @@ Use these official sources for content updates:
 - Do not write directly to `main` branch.
 - Use `safe-outputs` with `create-pull-request` to propose changes for Mona's review.
 - Use a pull request title that mentions Mona or GitHub Info.
-- Use web-fetch to read external content from GitHub Blog and GitHub Changelog.
+- Use web-fetch to read external content from GitHub Blog, GitHub Changelog, and Awesome Copilot workflows.
 - Use repository API tools instead of terminal commands or sandboxed commands.
 - Ensure all external content is fetched from public URLs only.
